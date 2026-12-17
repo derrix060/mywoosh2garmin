@@ -97,8 +97,8 @@ For each activity, the app will:
 ### Build
 
 ```bash
-# Linux
-go build -o mywhoosh2garmin .
+# Local binary for the current platform → bin/mywhoosh2garmin
+make bin
 
 # macOS universal app bundle → dist/MyWhoosh2Garmin.app and dist/mywhoosh2garmin-macos.zip
 make app
