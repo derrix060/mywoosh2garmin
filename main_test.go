@@ -180,3 +180,12 @@ func searchSubstr(s, sub string) bool {
 	}
 	return false
 }
+
+// A fetch_days value in config.json outside the offered options falls back to the default.
+func TestValidFetchDays(t *testing.T) {
+	for in, want := range map[int]int{30: 30, 365: 365, 0: defaultFetchDays, -5: defaultFetchDays, 11: defaultFetchDays, 100000: defaultFetchDays} {
+		if got := validFetchDays(in); got != want {
+			t.Errorf("validFetchDays(%d) = %d, want %d", in, got, want)
+		}
+	}
+}

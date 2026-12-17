@@ -64,10 +64,10 @@ Tick **Remember passwords in the system keychain** to store both passwords in ma
 
 ### 3. Fetch Activities
 
-Click **📋 Fetch Activities (last 10 days)** and the app will:
+Pick a range in **Days** (default 10; remembered between runs), then click **📋 Fetch Activities** and the app will:
 
 1. Log in to your MyWhoosh account (or resume a cached session)
-2. Fetch your activities from the last 10 days
+2. Fetch your activities from the selected number of days
 3. Display them in a list showing date, title, distance, duration, power, and heart rate — with an upload button next to each one
 
 ### 4. Upload to Garmin
