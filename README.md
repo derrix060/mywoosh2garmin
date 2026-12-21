@@ -100,6 +100,9 @@ For each activity, the app will:
 # Local binary for the current platform → bin/mywhoosh2garmin
 make bin
 
+# Rebuild bin/mywhoosh2garmin and start it
+make run
+
 # macOS universal app bundle → dist/MyWhoosh2Garmin.app and dist/mywhoosh2garmin-macos.zip
 make app
 
