@@ -2,7 +2,7 @@ GOVULNCHECK_VER := v1.10.0
 VERSION ?= 0.0.0
 APP := dist/MyWhoosh2Garmin.app
 
-.PHONY: check tidy vet test vuln app
+.PHONY: check tidy vet test vuln bin run app
 
 check: tidy vet test vuln
 
@@ -17,6 +17,12 @@ test:
 
 vuln:
 	go run golang.org/x/vuln/cmd/govulncheck@$(GOVULNCHECK_VER) ./...
+
+bin:
+	CGO_ENABLED=1 go build -o bin/mywhoosh2garmin .
+
+run: bin
+	./bin/mywhoosh2garmin
 
 app:
 	rm -rf $(APP) dist/mywhoosh2garmin-macos.zip
