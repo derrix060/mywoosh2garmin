@@ -1,4 +1,4 @@
-GOVULNCHECK_VER := v1.10.0
+GOVULNCHECK_VER := v1.11.0
 VERSION ?= 0.0.0
 APP := dist/MyWhoosh2Garmin.app
 
